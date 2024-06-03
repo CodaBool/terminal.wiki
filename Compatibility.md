@@ -10,7 +10,7 @@ This module allows you to define puzzles which lock interacting with actors, ite
 
 ## Page
 1. Open the puzzle config for a journal page. Keep in mind this is different than a journal. You must begin editing a page inside a journal to first see the "Puzzle Lock" button.
-2. Pick any puzzle, copy the code below and paste it into "Unlock Macro", and change "on unlock" to "Observer" & "Unlocking Player". 
+2. Pick any puzzle, copy the code below and paste it into "Unlock Macro", and change "on unlock" to "Observer" & "All players". 
 
 ```javascript
 game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: user.id })
@@ -25,7 +25,7 @@ game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: 
 ```
 ![uuid creation](https://raw.githubusercontent.com/CodaBool/terminal/main/img/link.webp)
 
-4. Finally you must set the puzzle locked page to ownership of "limited". 
+4. Finally you must set the puzzle locked page to ownership of "limited" for all players. 
 
 ![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/perm.webp)
 
