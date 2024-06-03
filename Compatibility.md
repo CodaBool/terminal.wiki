@@ -44,6 +44,7 @@ Its possible to have a puzzle lock before Terminal can be opened. Keep in mind t
 2. Import the "Open Terminal for specific user" macro from your "Terminal Macros" compendium. 
 3. Add a new action to the triggers tab of the tile config of "Run Macro". Set its only argument to the Tile ID or UUID that has a Terminal configured.
 
+> Don't just copy what I have here for the args. Use your own Tile ID/UUID!
 ![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/trigger.webp)
 
 4. Have any player click on the tile
