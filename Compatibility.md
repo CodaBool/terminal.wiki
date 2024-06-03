@@ -37,7 +37,7 @@ game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: 
 
 
 ## Tile
-> This requires having Monk's Active Tiles module enabled
+> This requires having Monk's Active Tiles module enabled. At the time of writing 6/3/24, MAT is not working on V12. This is only possible on V11.
 Its possible to have a puzzle lock before Terminal can be opened. Keep in mind that the developer, `theripper93`, has found only the "When: click" action will work for this. Having the action on "When: enter", will only open the puzzle lock for the GM.
 
 1. On the Triggers tab set "When" to only "click"
