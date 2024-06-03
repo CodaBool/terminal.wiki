@@ -1,64 +1,65 @@
 # Puzzle Locks
 > there is support for [puzzle locks](https://foundryvtt.com/packages/puzzle-locks)
 
-There are puzzle locks you can associate with actors, items, journals, pages, walls and tiles. The functionality with items and actors has no conflicts with Terminal. However, walls, pages, tiles and journals have some overlap with how Terminal works. As such you will have to follow the guide here to have the two modules place nice.
+This module allows you to define puzzles which lock interacting with actors, items, journals, journal pages, walls and tiles. The functionality with items and actors has no conflicts with Terminal. However, walls, journal pages, tiles and journals have some overlap with  Terminal features. As such you will have to follow the guide here to have the two modules place nice.
+
+## F.A.Q.
+- [how can I have a page/button of Terminal locked behind a puzzle lock?](#page)
+- [how can I have the Terminal locked behind a puzzle lock?](#tile)
+- [Are there other ways I can have a Terminal open on puzzle completion?](#generic)
 
 ## Page
-The recommended approach to lock a Journal page behind a puzzle is to follow this outline. Your page sheet will need the following configured inside its puzzle lock configuration window.
+1. Open the puzzle config for a journal page. Keep in mind this is different than a journal. You must begin editing a page inside a journal to first see the "Puzzle Lock" button.
+2. Pick any puzzle, copy the code below and paste it into "Unlock Macro", and change "on unlock" to "Observer" & "Unlocking Player". 
 
-- must be locked
-- must have the upcoming unlock macro
-- must set the unlock permissions to Observer or higher
-
-The following must be done inside the Journal you have associated with the Terminal:
-
-- must include a UUID link to the puzzle locked page inside an observable page
-- must have the locked page set to "limited" ownership for all players
-
-If you do these then you will have an integrated puzzle. Now let's get into the details on how to achieve the outlined requirements
-
-### Puzzle Config
-> Here is an example puzzle config
-
-![puzzle config](https://raw.githubusercontent.com/CodaBool/terminal/main/img/highlight_config.webp)
-
-> Use the copy button on this code block
 ```javascript
 game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: user.id })
 ```
 
-### Journal
-> Here is an example format for how UUID links can be created. Don't copy what I have here, just use it as a guide for how to format your link. To help find the values click the top left corner of a configuration window. This will copy its UUID. 
+![puzzle config](https://raw.githubusercontent.com/CodaBool/terminal/main/img/highlight_config.webp)
 
-![uuid creation](https://raw.githubusercontent.com/CodaBool/terminal/main/img/link.webp)
+3. You must now provide a way for the player to open the puzzle. The best way to do this is create a separate page which has a UUID link to the puzzle locked page. Here is an example format for how you can create UUID links in a page:
 
 ```javascript
 @UUID[JournalEntry.YOUR_JOURNAL_ID_GOES_HERE.JournalEntryPage.YOUR_PAGE_ID_GOES_HERE]{placeholder text}
 ```
+![uuid creation](https://raw.githubusercontent.com/CodaBool/terminal/main/img/link.webp)
 
-
-> Set the locked page to the correct permission of "limited"
-
+4. Finally you must set the puzzle locked page to ownership of "limited". 
 
 ![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/perm.webp)
 
-. This will send out a socket event which will regenerate the buttons on the Terminal. There is also some helper minimize and maximize calls to the Terminal. Since puzzles get rendered at a lower layer than Terminal.
 
-### All done
-Now a player can click on the UUID link which will begin the puzzle. Once they complete it their Terminal buttons get regenerated with the new page they have unlocked.
+5. That's it, now when a player clicks on the UUID link they will see the puzzle. If it gets unlocked, then the buttons in the Terminal get regenerated. At that point the new page will be represented as a new button.
+
+> In order to reset this you must go back into the page puzzle lock config and "lock" it again. As well as set its ownership back to "limited"
+
 
 
 ## Tile
-enter one of these two into the unlock macro
+> This requires having Monk's Active Tiles module enabled
+Its possible to have a puzzle lock before Terminal can be opened. Keep in mind that the developer, `theripper93`, has found only the "When: click" action will work for this. Having the action on "When: enter", will only open the puzzle lock for the GM.
 
-### for all connected non-GM users
+1. On the Triggers tab set "When" to only "click"
+2. Import the "Open Terminal for specific user" macro from your "Terminal Macros" compendium. 
+3. Add a new action to the triggers tab of the tile config of "Run Macro". Set its only argument to the Tile ID or UUID that has a Terminal configured.
+
+![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/trigger.webp)
+
+4. Have any player click on the tile
+
+
+## Generic
+> If you want to just have the Terminal render for a player after they complete a specific puzzle lock. You could use one of these two code blocks inside your "Unlock Macro" field.
+
+**for just the triggering user**
+```javascript
+game.socket.emit('module.terminal', { action: "render", tid: object.id, uid: user.id })
+```
+
+**for all connected non-GM users**
 ```javascript
 for (const user of game.users.filter(u => u.active && !u.isGM)) {
   game.socket.emit('module.terminal', { action: "render", tid: object.id, uid: user.id })
 }
-```
-
-### for only the user that unlocked it
-```javascript
-game.socket.emit('module.terminal', { action: "render", tid: object.id, uid: user.id })
 ```
