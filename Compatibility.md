@@ -57,8 +57,8 @@ Its possible to have a puzzle lock before Terminal can be opened. Keep in mind t
 **for just the triggering user**
 ```javascript
 CONST TILE_ID = "abc123"
-// theripper93 does have the tile id exposed if running through on the tile document
-// it can be used under `object.id` all other documents (i.e. actors, items) will need the
+// theripper93 does have the tile id exposed if the macro is attached to a tile puzzle lock
+// it can be used under `object.id`. All other documents (i.e. actors, items) will need the
 // tile id manually entered for this `TILE_ID` variable
 game.socket.emit('module.terminal', { action: "render", tid: TILE_ID, uid: user.id })
 ```
