@@ -25,7 +25,7 @@ game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: 
 ```
 ![uuid creation](https://raw.githubusercontent.com/CodaBool/terminal/main/img/link.webp)
 
-4. Finally you must set the puzzle locked page to ownership of "limited" for all players. 
+4. Finally you must set the puzzle locked page to ownership of "limited" for all players ("None" should work as well, but conflicts with encrypted pages, so not recommended)
 
 ![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/perm.webp)
 
