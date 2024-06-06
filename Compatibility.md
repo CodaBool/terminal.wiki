@@ -16,7 +16,7 @@ This module allows you to define puzzles which lock interacting with actors, ite
 game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: user.id })
 ```
 
-![puzzle config](https://raw.githubusercontent.com/CodaBool/terminal/main/img/highlight_config.webp)
+![puzzle config](https://raw.githubusercontent.com/CodaBool/terminal/main/img/example_config.webp)
 
 3. You must now provide a way for the player to open the puzzle. The best way to do this is create a separate page which has a UUID link to the puzzle locked page. Here is an example format for how you can create UUID links in a page:
 
