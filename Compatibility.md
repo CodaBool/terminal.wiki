@@ -9,8 +9,8 @@ This module allows you to define puzzles which lock interacting with actors, ite
 - [Are there other ways I can have a Terminal open on puzzle completion?](#generic)
 
 ## Page
-1. Open the puzzle config for a journal page. Keep in mind this is different than a journal. You must begin editing a page inside a journal to first see the "Puzzle Lock" button.
-2. Pick any puzzle, copy the code below and paste it into "Unlock Macro", and change "on unlock" to "Observer". 
+1. Open the puzzle config for a journal page. Keep in mind this is different than a journal. You must begin editing a page inside a journal to first see the `Puzzle Lock` button.
+2. Pick any puzzle, copy the code below and paste it into `Unlock Macro`, and change `On Unlock Permissions` to `Observer`. 
 
 ```javascript
 game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: user.id })
