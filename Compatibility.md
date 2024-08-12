@@ -44,8 +44,9 @@ Its possible to have a puzzle lock before Terminal can be opened. Keep in mind t
 2. Import the "Open Terminal for specific user" macro from your "Terminal Macros" compendium. 
 3. Add a new action to the triggers tab of the tile config of "Run Macro". Set its only argument to the Tile UUID that has a Terminal configured.
 
-> Don't just copy what I have here () for the args. Use your own Tile UUID!
-![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/trigger.webp)
+> Don't just copy what I have here for the args. Use your own Tile UUID!
+![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/trigger_2024.webp)
+
 
 4. Have any player click on the tile
 
@@ -55,17 +56,17 @@ Its possible to have a puzzle lock before Terminal can be opened. Keep in mind t
 
 **for just the triggering user**
 ```javascript
-CONST TILE_ID = "abc123"
+CONST TILE_UUID = "Scene.abc.Tile.123"
 // theripper93 does have the tile id exposed if the macro is attached to a tile puzzle lock
 // it can be used under `object.id`. All other documents (i.e. actors, items) will need the
-// tile id manually entered for this `TILE_ID` variable
-game.socket.emit('module.terminal', { action: "render", tid: TILE_ID, uid: user.id })
+// tile id manually entered for this `TILE_UUID` variable
+game.socket.emit('module.terminal', { action: "render", tuid: TILE_UUID, uid: user.id })
 ```
 
 **for all connected non-GM users**
 ```javascript
-CONST TILE_ID = "abc123"
+CONST TILE_UUID = "Scene.abc.Tile.123"
 for (const user of game.users.filter(u => u.active && !u.isGM)) {
-  game.socket.emit('module.terminal', { action: "render", tid: TILE_ID, uid: user.id })
+  game.socket.emit('module.terminal', { action: "render", tuid: TILE_UUID, uid: user.id })
 }
 ```
