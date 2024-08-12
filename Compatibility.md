@@ -1,7 +1,7 @@
 # Puzzle Locks
 > there is support for [puzzle locks](https://foundryvtt.com/packages/puzzle-locks)
 
-This module allows you to define puzzles which lock interacting with actors, items, journals, journal pages, walls and tiles. The functionality with items and actors has no conflicts with Terminal. However, walls, journal pages, tiles and journals have some overlap with  Terminal features. As such you will have to follow the guide here to have the two modules place nice.
+This module allows you to define puzzles which lock interacting with actors, items, journals, journal pages, walls and tiles. The functionality with items and actors has no conflicts with Terminal. However, walls, journal pages, tiles and journals have some overlap with  Terminal features. As such you will have to follow the guide here to have the two modules play nice.
 
 ## F.A.Q.
 - [how can I have a page/button of Terminal locked behind a puzzle lock?](#page)
