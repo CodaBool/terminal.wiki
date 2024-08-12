@@ -20,8 +20,9 @@ game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: 
 
 3. You must now provide a way for the player to open the puzzle. The best way to do this is create a separate page which has a UUID link to the puzzle locked page. Here is an example format for how you can create UUID links in a page:
 
+> in Foundry V12+ you can get the UUID of any document by clicking the top left icon of a window
 ```javascript
-@UUID[JournalEntry.YOUR_JOURNAL_ID_GOES_HERE.JournalEntryPage.YOUR_PAGE_ID_GOES_HERE]{placeholder text}
+@UUID[YOUR_PAGE_UUID_GOES_HERE]{placeholder text}
 ```
 ![uuid creation](https://raw.githubusercontent.com/CodaBool/terminal/main/img/link.webp)
 
@@ -30,22 +31,20 @@ game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: 
 ![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/perm.webp)
 
 
-5. That's it, now when a player clicks on the UUID link they will see the puzzle. If it gets unlocked, then the buttons in the Terminal get regenerated. At that point the new page will be represented as a new button.
+5. That's it, now when a player clicks on the UUID link they will see the puzzle. If it gets unlocked, then the buttons in the Terminal get regenerated. At that point the new page will be represented as a new button (if you have several buttons for the Terminal it may not be immediately obvious to the person viewing the Terminal that a new button has shown up. You as the GM may need to hint to them that a new button has appeared).
 
 > In order to reset this you must go back into the page puzzle lock config and "lock" it again. As well as set its ownership back to "limited"
 
 
 
 ## Tile
-> This requires having Monk's Active Tiles module enabled. At the time of writing 6/3/24, MAT is not working on V12. This is only possible on V11.
-
 Its possible to have a puzzle lock before Terminal can be opened. Keep in mind that the developer, `theripper93`, has found only the "When: click" action will work for this. Having the action on "When: enter", will only open the puzzle lock for the GM.
 
 1. On the Triggers tab set "When" to only "click"
 2. Import the "Open Terminal for specific user" macro from your "Terminal Macros" compendium. 
-3. Add a new action to the triggers tab of the tile config of "Run Macro". Set its only argument to the Tile ID or UUID that has a Terminal configured.
+3. Add a new action to the triggers tab of the tile config of "Run Macro". Set its only argument to the Tile UUID that has a Terminal configured.
 
-> Don't just copy what I have here for the args. Use your own Tile ID/UUID!
+> Don't just copy what I have here () for the args. Use your own Tile UUID!
 ![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/trigger.webp)
 
 4. Have any player click on the tile
