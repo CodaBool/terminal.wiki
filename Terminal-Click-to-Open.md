@@ -23,7 +23,13 @@ The two macros do exactly what you'd expect from their name. The key difference 
 
 2. Go to the Actions sub-tab and add a new action of `Run Macro`
 
-> For selecting the entity, you don't need to import the macro. Open the compendium and have the `Terminal Macros` window open. Then use the crosshair icon button in MAAT to select the macro straight from the compendium!
+> You should import the macros from the compendium. They can be found under `Terminal Macros`. Use the Import All button after right clicking on them
+![](https://github.com/CodaBool/terminal/blob/main/img/import.jpg?raw=true)
+
+> Now in MAAT use the crosshair icon button in MAAT to select the macro (you'll need to open the macro directory and click on it there). 
+
+#### Warning
+It is possible to directly map to the macro in the compendium, without importing. However, when Terminal updates these macros they change name (the version is in the name). Meaning the macro it expects will no longer exist. If you instead import them its likely behavior won't break. But the macro will be out of date and Terminal will prompt you delete and reimport.
 
 ![](https://github.com/CodaBool/terminal/blob/main/img/run_macro_maat.jpg?raw=true)
 
