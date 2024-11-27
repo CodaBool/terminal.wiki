@@ -42,6 +42,7 @@ Now in MAAT use the crosshair icon button in MAAT to select the macro (you'll ne
 
 <details>
   <summary>Open for all users</summary>
+
 > [!NOTE]  
 > this macro requires only the Tile UUID for the `Args` value
 
