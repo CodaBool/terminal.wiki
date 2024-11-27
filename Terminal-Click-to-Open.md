@@ -11,7 +11,7 @@ If you want to open a Terminal window from sources other than the typical token 
 
 ![](https://github.com/CodaBool/terminal/blob/main/img/macros.jpg?raw=true)
 
-The two macros do exactly what you'd expect from their name. The key difference for this guide is in what information is __required__ to run them. Both require the `Tile UUID` and Open for specific user requires one additional piece of information, the `User UUID`.
+The two macros do exactly what you'd expect from their name. The key difference for this guide is in what information is __required__ to run them. Both require the `Tile UUID` and `Open Terminal for specific user` requires one additional piece of information, the `User UUID`.
 
 # How to Run a Macro with arguments
 
