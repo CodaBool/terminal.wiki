@@ -17,7 +17,7 @@ The two macros do exactly what you'd expect from their name. The key difference 
 
 > you need MAAT module enabled
 
-1. Go to the triggers tab and edit the `When` from `Enter` -> `Click` (consider checking the `Allow when paused`)
+1. Go to the triggers tab and edit the `When` from `Enter` -> `Click`
 
 ![](https://github.com/CodaBool/terminal/blob/main/img/when_click.jpg?raw=true)
 
