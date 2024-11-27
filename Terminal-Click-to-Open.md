@@ -23,7 +23,7 @@ The two macros do exactly what you'd expect from their name. The key difference 
 
 2. Go to the Actions sub-tab and add a new action of `Run Macro`
 
-> For selecting the entity, you don't need to import the macro. Just open your `Terminal Macros` in the compendium. Then use the crosshair icon button to select the entity and click on macro you want.
+> For selecting the entity, you don't need to import the macro. Open the compendium and have the `Terminal Macros` window open. Then use the crosshair icon button in MAAT to select the macro straight from the compendium!
 
 ![](https://github.com/CodaBool/terminal/blob/main/img/run_macro_maat.jpg?raw=true)
 
