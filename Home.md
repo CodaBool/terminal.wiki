@@ -1,3 +1,3 @@
-Welcome to the terminal wiki!
+# 🖥️ Welcome!
 
-All the content is in the pages section on the right `------>`
+> All the content is in the pages section on the right `------>`
