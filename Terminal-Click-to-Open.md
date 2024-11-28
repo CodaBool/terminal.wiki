@@ -42,8 +42,8 @@ Now in MAAT use the crosshair icon button in MAAT to select the macro (you'll ne
 
 <details>
   <summary>Open for all users</summary>
+<br/>
 
-> [!NOTE]  
 > this macro requires only the Tile UUID for the `Args` value
 
 ### How to get the Tile UUID
@@ -56,7 +56,7 @@ Open the tile config for the Tile that has a Terminal associated with it. Click 
 <details>
   <summary>Open for one user</span></summary>
 
-> [!NOTE]  
+<br/>
 > this macro requires __two__ values in the `Args` field. The `Tile UUID` and the `User UUID`
 
 ### How to get the Tile UUID
