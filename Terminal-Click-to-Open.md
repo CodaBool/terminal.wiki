@@ -30,7 +30,7 @@ You should import the macros from the compendium. They can be found under `Termi
 
 
 > [!WARNING]  
-> It is possible to directly map to the macro in the compendium, without importing. However, when Terminal updates these macros they change name (the version is in the name). Meaning the macro it expects will no longer exist. Instead import the macros and Terminal will automatically tell you if there is a new macro version available.
+> It is possible to directly map to the macro in the compendium, without importing. However, when Terminal updates these macros they change name (the version is in the name). Meaning the macro it expects will no longer exist. Instead import the macros and Terminal will automatically tell you if there is a new macro version available. Just make sure to go back and update the trigger with the new macro version.
 
 Now in MAAT use the crosshair icon button in MAAT to select the macro (you'll need to open the macro directory and click on it there). 
 
