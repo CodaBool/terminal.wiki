@@ -35,7 +35,7 @@ You should import the macros from the compendium. They can be found under `Termi
 Now in MAAT use the crosshair icon button in MAAT to select the macro (you'll need to open the macro directory and click on it there). 
 
 
-![](https://github.com/CodaBool/terminal/blob/main/img/run_macro_maat.jpg?raw=true)
+![](https://github.com/CodaBool/terminal/blob/main/img/macro_link.png?raw=true)
 
 3. Supply your chosen macro with arguments. What arguments depends on the behavior you want (click to expand the sections below).
 
