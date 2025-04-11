@@ -8,7 +8,7 @@ If you want to open a Terminal window from sources other than the typical token 
 
 ## How?
 > [!IMPORTANT]  
-> Macro arguments are not yet supported in Foundry. Meaning you will have to rely on a module called [Monk's Active Tile Trigger](https://foundryvtt.com/packages/monks-active-tiles) (MAAT). This guide will assume you have this module installed.
+> Macro arguments are not yet supported in Foundry. Meaning you will have to rely on a module called [Monk's Active Tile Trigger](https://foundryvtt.com/packages/monks-active-tiles) (MATT). This guide will assume you have this module installed.
 
 ![](https://github.com/CodaBool/terminal/blob/main/img/macros.jpg?raw=true)
 
@@ -16,7 +16,7 @@ The two macros do exactly what you'd expect from their name. The key difference 
 
 # How to Run a Macro with arguments
 
-> you need MAAT module enabled
+> you need MATT module enabled
 
 1. Go to the triggers tab and edit the `When` from `Enter` -> `Click`
 
@@ -32,7 +32,7 @@ You should import the macros from the compendium. They can be found under `Termi
 > [!WARNING]  
 > It is possible to directly map to the macro in the compendium, without importing. However, when Terminal updates these macros they change name (the version is in the name). Meaning the macro it expects will no longer exist. Instead import the macros and Terminal will automatically tell you if there is a new macro version available. Just make sure to go back and update the trigger with the new macro version.
 
-Now in MAAT use the crosshair icon button in MAAT to select the macro (you'll need to open the macro directory and click on it there). 
+Now in MATT use the crosshair icon button in MATT to select the macro (you'll need to open the macro directory and click on it there). 
 
 
 ![](https://github.com/CodaBool/terminal/blob/main/img/macro_link.png?raw=true)
@@ -71,7 +71,7 @@ Then click on the UUID button at the top right of the window
 
 ![](https://github.com/CodaBool/terminal/blob/main/img/copy_user_uuid.jpg?raw=true)
 
-> to supply two arguments for MAAT, you must separate the values with a __space__ (this is different than how Terminal takes multiple arguments, there a comma is used to delimit values)
+> to supply two arguments for MATT, you must separate the values with a __space__ (this is different than how Terminal takes multiple arguments, there a comma is used to delimit values)
 
 </details>
 
