@@ -18,7 +18,7 @@ The two macros do exactly what you'd expect from their name. The key difference 
 
 > you need MATT module enabled
 
-1. Go to the triggers tab and edit the `When` from `Enter` -> `Click`
+1. Go to the triggers tab and edit the `When` from `Enter` -> `Click` (I think Enter might no longer be the default, disregard this step if you don't see it set to `Enter`)
 
 ![](https://github.com/CodaBool/terminal/blob/main/img/when_click.jpg?raw=true)
 
